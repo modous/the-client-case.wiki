@@ -21,3 +21,11 @@ Toen ik wist wat ik allemaal in mijn website wou ben ik begonnen met schetsen. I
 ![SmartSelect_20221013_121916_Gallery](https://user-images.githubusercontent.com/34092733/195571837-433513c4-feb3-4b69-a66d-111ad3e99fcb.jpg)
 
 
+<h2>Bouwen</h2>
+Bij het bouwen van de website begon ik met de pages aan te maken die ik zou gaan gebruiken. Daarna heb ik in de html page de standaard layout gemaakt en heb ik daarna al mijn pages in de HEAD aan elkaar gekoppeld. Hierna heb ik het OBA logo in de HEADER gezet en ben ik alle onderdelen van mijn schets gaan invullen zonder enige styling. Toen alles op de juiste plek stond heb ik de google API gebruikt om de map te laten werken met de markers en de pop-ups. Toen ik later merkte dat als ik mijn pagina opende via github de google api niet werkte ben ik overgestapt naar Leaflet. In Leaflet merkte ik dat alles een stuk soepeler ging en was daarom ook veel sneller klaar met het in elkaar zetten van de markers en pop-ups. Toen ik merkte dat ik bijna alles had wat ik wou ben ik alles responsive gaan maken en heb ik bijvoorbeeld de grid template gebruikt voor de NAV bar. Ook ben ik als laatst de FOOTER gaan maken en heb ik met media querys alles er netjes uit laten zien wanneer je het scherm groter of kleiner maakt.
+
+<h2>Integreren</h2>
+De website heb ik live gezet op github.
+
+<h2>Testen</h2>
+Ik heb tijdens het bouwen veel getest of alles werkte. De google API die het niet deed was de enige grote probleem die ik had die ik wel snel kon oplossen.
